@@ -1,0 +1,6 @@
+The extension of the Conway's Game of Life simulation allows users to control the grid size, initial density of live cells, and the number of simulation steps through command-line arguments. The program is executed with the command: java LifeSimulation [gridSize] [initialDensity] [numIterations]. The first argument, gridSize, specifies the dimensions of the grid (both rows and columns), defaulting to 100 if not provided. The second argument, initialDensity, is a decimal between 0.0 and 1.0 that represents the probability of each cell starting as alive, with a default of 0.25. The third argument, numIterations, defines the number of time steps for the simulation to run; by default, this is set to -1, causing the simulation to run indefinitely.
+
+If --help is passed as an argument, the program displays usage instructions and exits. For example, running java LifeSimulation 50 will create a 50x50 grid with a 25% chance of cells being alive initially, and the simulation will run indefinitely. Providing both gridSize and initialDensity arguments, such as java LifeSimulation 50 0.5, creates a 50x50 grid with a 50% initial density of live cells, running indefinitely. Specifying all three arguments, like java LifeSimulation 50 0.5 100, will create a 50x50 grid with a 50% initial density and run for 100 steps.
+
+
+ 

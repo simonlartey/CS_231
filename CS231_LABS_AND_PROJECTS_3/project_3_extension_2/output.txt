@@ -1,0 +1,37 @@
+Iteration: 100
+Average Distance Between Agents: 517.6428126320169
+Percentage of Agents Moved: 24.0%
+Average Cluster Size (Radius 50): 1.9257142857142857
+Social Agents: 57 | AntiSocial Agents: 89 | Curious Agents: 16 | BoundaryAvoiding Agents: 13
+
+Iteration: 200
+Average Distance Between Agents: 516.9096658313057
+Percentage of Agents Moved: 16.0%
+Average Cluster Size (Radius 50): 1.88
+Social Agents: 33 | AntiSocial Agents: 128 | Curious Agents: 7 | BoundaryAvoiding Agents: 7
+
+Iteration: 300
+Average Distance Between Agents: 516.6231082074361
+Percentage of Agents Moved: 8.571428571428571%
+Average Cluster Size (Radius 50): 1.8457142857142856
+Social Agents: 17 | AntiSocial Agents: 149 | Curious Agents: 6 | BoundaryAvoiding Agents: 3
+
+Iteration: 400
+Average Distance Between Agents: 522.7647718591595
+Percentage of Agents Moved: 6.2857142857142865%
+Average Cluster Size (Radius 50): 1.7885714285714285
+Social Agents: 12 | AntiSocial Agents: 157 | Curious Agents: 5 | BoundaryAvoiding Agents: 1
+
+Iteration: 500
+Average Distance Between Agents: 523.0042888083667
+Percentage of Agents Moved: 3.428571428571429%
+Average Cluster Size (Radius 50): 1.7657142857142858
+Social Agents: 7 | AntiSocial Agents: 165 | Curious Agents: 3 | BoundaryAvoiding Agents: 0
+
+Iteration: 600
+Average Distance Between Agents: 523.1349174989635
+Percentage of Agents Moved: 0.5714285714285714%
+Average Cluster Size (Radius 50): 1.7657142857142858
+Social Agents: 2 | AntiSocial Agents: 170 | Curious Agents: 3 | BoundaryAvoiding Agents: 0
+
+Total Number of Agents: 100

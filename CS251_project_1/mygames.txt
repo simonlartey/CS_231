@@ -1,0 +1,26 @@
+--INITIAL HANDS--
+Player Hand --> [5]:5
+Dealer Hand --> [5]:5
+--FINAL HANDS--
+Player Hand --> [5, 7, 3, 11]:26
+Dealer Hand --> [5, 3, 9]:17
+--GAME RESULTS--
+Dealer has won!
+
+--INITIAL HANDS--
+Player Hand --> [3]:3
+Dealer Hand --> [8]:8
+--FINAL HANDS--
+Player Hand --> [3, 4, 9]:16
+Dealer Hand --> [8, 5, 10]:23
+--GAME RESULTS--
+Player has won!
+
+--INITIAL HANDS--
+Player Hand --> [7]:7
+Dealer Hand --> [8]:8
+--FINAL HANDS--
+Player Hand --> [7, 9]:16
+Dealer Hand --> [8, 10]:18
+--GAME RESULTS--
+Dealer has won!
